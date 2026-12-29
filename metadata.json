@@ -1,0 +1,6 @@
+{
+  "name": "Solstice Orbit",
+  "description": "A precision dual-planet rhythm game inspired by A Dance of Fire and Ice with sample-accurate Web Audio synthesis, swirl reversals, BPM shifts, and audio calibration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
